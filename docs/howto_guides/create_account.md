@@ -31,5 +31,7 @@ User should select "ORCID iD Permissions" to ensure the orcid id is linked to th
 
 After registering, you can review and update your profile at any time from the account menu (top right of Science Central) under **My Profile**.
 
+![My Profile](../_static/images/user_profile/profile_personal_information.png)
+
 
 

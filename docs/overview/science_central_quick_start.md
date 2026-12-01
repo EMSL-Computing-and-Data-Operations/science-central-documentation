@@ -5,11 +5,11 @@
 ### Platform Access
 1. **Navigate to**: https://sc.emsl.pnnl.gov/
 2. **Dashboard**: Access the All Modules view
-3. **Selection**: Choose the appropriate tool for your research. The All Modules view has six cards: Research Pathway, LIMS, Data, Modeling Workbench, Insight Engine, and Circles.
+3. **Selection**: Choose the appropriate tool for your research. The All Modules view has six cards: Proposal Management, LIMS, Data, Modeling Workbench, Insight Engine, and Circles.
 
 ### Component Selection Guide
 
-#### Choose **Research Pathway** when you need to:
+#### Choose **Proposal Management** (Research Pathway) when you need to:
 - Submit research proposals and letters of intent (LOI)
 - Track the status of submitted proposals
 - Manage user projects and experiments
@@ -67,7 +67,7 @@
 
 #### Getting Started with Proposals
 1. **Login**: Log in to Science Central with your EMSL account
-2. **Access**: Select Research Pathway from the side menu
+2. **Access**: Select Proposal Management from the All Modules view or the side menu; it opens Research Pathway
 3. **Navigate**: Use the User Pathway menu to access key functions:
    - **Portal**: Submit new proposals and manage existing proposals and projects
    - **Schedule Experiments**: Book instrument time and plan experiments

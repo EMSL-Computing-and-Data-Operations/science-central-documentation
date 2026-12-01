@@ -2,11 +2,11 @@
 
 ## About Research Pathway
 
-Research Pathway (formerly Proposal Management) is an Environmental Molecular Sciences Laboratory (EMSL) platform which facilitates the submission of proposals to open proposal calls and for the full project lifecycle. EMSL supports several proposal types, providing a wide range of opportunities for researchers. For detailed information about the types of proposals offered at EMSL, please visit [Types of EMSL Proposals](https://www.emsl.pnnl.gov/proposals#types-of-proposals).
+Research Pathway is the application behind the **Proposal Management** card in Science Central. It is an Environmental Molecular Sciences Laboratory (EMSL) platform which facilitates the submission of proposals to open proposal calls and for the full project lifecycle. EMSL supports several proposal types, providing a wide range of opportunities for researchers. For detailed information about the types of proposals offered at EMSL, please visit [Types of EMSL Proposals](https://www.emsl.pnnl.gov/proposals#types-of-proposals).
 
 ## Getting Started
 
-To access Research Pathway and submit proposals, log in to [Science Central](https://sc.emsl.pnnl.gov/) and open [Research Pathway](https://sc.emsl.pnnl.gov/?subSrc=proposal_management) from the side menu. If you are a new user and have not created an account, please follow the steps in our [registration guide](../howto_guides/create_account.md) for successful account creation.
+To access Research Pathway and submit proposals, log in to [Science Central](https://sc.emsl.pnnl.gov/) and select the **Proposal Management** card on the All Modules view (or the Proposal Management icon in the side menu). This opens [Research Pathway](https://sc.emsl.pnnl.gov/?subSrc=proposal_management). If you are a new user and have not created an account, please follow the steps in our [registration guide](../howto_guides/create_account.md) for successful account creation.
 Please make sure your profile is complete, including all fields marked with a red asterisk and the citizenship field. You can review it any time from the account menu (top right) under **My Profile**.
 
 ## Submitting Proposals

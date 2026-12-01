@@ -16,8 +16,8 @@ About applications of Science Central™
 
 Here is the overview of the key components and applications of Science Central™
 
-1. `Research Pathway <https://sc.emsl.pnnl.gov/?subSrc=proposal_management>`_: 
-    Research Pathway (formerly Proposal Management) of Science Central™ streamlines and facilitates the process of research proposal submission, review and tracking, 
+1. `Proposal Management (Research Pathway) <https://sc.emsl.pnnl.gov/?subSrc=proposal_management>`_: 
+    Research Pathway, opened from the Proposal Management card of Science Central™, streamlines and facilitates the process of research proposal submission, review and tracking, 
     ensuring efficiency and collaboration among project participants and coordinators. It helps researchers to manage their resources through resource management component 
     which enables researchers/users to allocate and manage project resources efficiently. The platform also provides tools for tracking resource usage, including equipment, 
     materials, and personnel, ensuring optimal resource allocation.

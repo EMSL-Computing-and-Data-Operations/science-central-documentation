@@ -83,6 +83,10 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 **A:** Open **My Profile** from the account menu (top right of Science Central). Your primary email is shown under Contact Information; it is tied to your account and can't be changed there, so contact support to change it. To link ORCID, go to the Personal Information tab and click **Link ORCID**; you'll be redirected to ORCID to authorize the connection and then returned to your profile. For conflicts (email already used), request an account merge.
 
+![My Profile, Personal Information tab](../_static/images/user_profile/profile_personal_information.png)
+
+![My Profile, Contact Information tab](../_static/images/user_profile/profile_contact_information.png)
+
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
 - Screenshots of errors or verification failures
