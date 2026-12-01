@@ -5,11 +5,11 @@
 ### Platform Access
 1. **Navigate to**: https://sc.emsl.pnnl.gov/
 2. **Dashboard**: Access the All Modules view
-3. **Selection**: Choose the appropriate tool for your research
+3. **Selection**: Choose the appropriate tool for your research. The All Modules view has six cards: Proposal Management, LIMS, Data, Modeling Workbench, Insight Engine, and Circles.
 
 ### Component Selection Guide
 
-#### Choose **Proposal Management** when you need to:
+#### Choose **Proposal Management** (Research Pathway) when you need to:
 - Submit research proposals and letters of intent (LOI)
 - Track the status of submitted proposals
 - Manage user projects and experiments
@@ -32,7 +32,7 @@
 - Manage sample information and workflows
 - Access reviewer tables for sample status
 
-#### Choose **L7 Enterprise Science Platform** when you need to:
+#### Choose **L7 Enterprise Science Platform** (inside LIMS, PNNL staff only) when you need to:
 - Manage laboratory information systems
 - Track samples, projects, and workflows
 - Access comprehensive LIMS functionality
@@ -66,18 +66,18 @@
 ### For Proposal Submission and Management
 
 #### Getting Started with Proposals
-1. **Access**: Select Proposal Management from the main menu
-2. **Login**: Authenticate through NEXUS User Portal
-3. **Navigate**: Use the dashboard to access key functions:
-   - **Proposals/Projects**: Submit new proposals and manage existing ones
+1. **Login**: Log in to Science Central with your EMSL account
+2. **Access**: Select Proposal Management from the All Modules view or the side menu; it opens Research Pathway
+3. **Navigate**: Use the User Pathway menu to access key functions:
+   - **Portal**: Submit new proposals and manage existing proposals and projects
    - **Schedule Experiments**: Book instrument time and plan experiments
    - **Get Data**: Access your experimental data and results
    - **Publications**: Manage publication requirements and submissions
-4. **Submit**: Click "Submit a Proposal/LOI" to start a new proposal
+4. **Submit**: Click "Create A New Proposal" to start a new proposal
 5. **Track**: Monitor proposal status and project progress through the dashboard
 
 #### Key Features Available:
-- **ORCID Integration**: Link your ORCID profile for streamlined submission
+- **ORCID Integration**: Link your ORCID iD from **My Profile** for streamlined submission
 - **Training Modules**: Access required training for facility use
 - **Reviews**: Participate in the peer review process
 - **Sample Status**: Track sample processing (coming soon)
@@ -104,14 +104,14 @@
 ### For Sample Management and LIMS
 
 #### Getting Started with Sample Submission
-1. **Access**: Navigate to LIMS → Sample Submission
+1. **Access**: Select the LIMS card. Most users go straight to the Sample Submission portal; PNNL staff see a LIMS page with two cards and select Sample Submission
 2. **Templates**: Download metadata templates for sample preparation
 3. **Submit**: Create new shipment applications with sample metadata
 4. **Track**: Monitor shipment status and processing progress
 5. **Review**: Access reviewer tables for detailed sample information
 
 #### Getting Started with L7 Platform
-1. **Access**: Navigate to LIMS → L7 for comprehensive laboratory management
+1. **Access**: Navigate to LIMS → L7 for comprehensive laboratory management. L7 is not a separate module on the All Modules view; it appears only for PNNL staff, as the second card on the LIMS page, and opens in a new browser tab
 2. **Dashboard**: View key metrics and recent activity
 3. **Manage**: Access various laboratory functions:
    - **Entities**: Register and manage laboratory entities
@@ -203,7 +203,7 @@ plt.show()
 
 #### Common Issues and Solutions
 
-**Issue**: Cannot access Proposal Management
+**Issue**: Cannot access Research Pathway
 - **Solution**: Ensure you have valid EMSL user credentials
 - **Alternative**: Check ORCID integration and profile completion
 - **Contact**: User Office at uo@emsl.pnnl.gov for account issues
@@ -265,7 +265,7 @@ plt.show()
 
 ## Best Practices
 
-### Proposal Management
+### Research Pathway
 - **Preparation**: Complete ORCID profile before submitting proposals
 - **Documentation**: Maintain clear project descriptions and objectives
 - **Deadlines**: Submit proposals well before deadline dates
@@ -318,7 +318,7 @@ plt.show()
 ### Documentation
 - **Platform Guides**: Comprehensive documentation for each component
 - **Tutorials**: Step-by-step instructional materials
-- **User Guides**: Specific documentation for Proposal Management, LIMS, and Data Portal
+- **User Guides**: Specific documentation for Research Pathway, LIMS, and Data Portal
 - **Best Practices**: Methodology recommendations
 - **FAQ Resources**: Answers to common questions at https://www.emsl.pnnl.gov/user-program/faqs
 

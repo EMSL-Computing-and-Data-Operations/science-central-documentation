@@ -7,7 +7,7 @@ If you can't find the answer you're looking for, or if the suggested solutions d
 
 **Q: I can't log in because my account is linked to an old email address I no longer access. What should I do?**
 
-**A:** Contact NEXUS support to update the account email. Support will verify identity and change the email so you can request password resets.
+**A:** The primary email is tied to your account and can't be changed from your profile. Contact Science Central support at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) to update it. Support will verify your identity and change the email so you can request password resets.
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -81,7 +81,11 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 **Q: How do I change my account email or link/unlink ORCID?**
 
-**A:** Update email in Profile → Edit → Change Email and confirm via verification link. Link ORCID via the profile ORCID button and complete OAuth. For conflicts (email already used), request an account merge.
+**A:** Open **My Profile** from the account menu (top right of Science Central). Your primary email is shown under Contact Information; it is tied to your account and can't be changed there, so contact support to change it. To link ORCID, go to the Personal Information tab and click **Link ORCID**; you'll be redirected to ORCID to authorize the connection and then returned to your profile. For conflicts (email already used), request an account merge.
+
+![My Profile, Personal Information tab](../_static/images/user_profile/profile_personal_information.png)
+
+![My Profile, Contact Information tab](../_static/images/user_profile/profile_contact_information.png)
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -197,7 +201,7 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 **Q: My data cart download failed or is incomplete — how to resume?**
 
-**A:** Try to resume the transfer if your client supports it. If not, regenerate the cart and restart transfer. For large downloads, request a pre-packaged tarball or staging link from support.
+**A:** Check the download’s status in Past Downloads. Try to resume the transfer if your client supports it. If not, regenerate the cart and restart transfer. Downloads larger than 10 GB can’t be downloaded to your local machine and must be transferred with Globus. For large downloads, request a pre-packaged tarball or staging link from support.
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -206,9 +210,9 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 - Last successful file
 - Error logs
 
-**Q: "Create Cart" does nothing or hangs — what now?**
+**Q: "Download" from My Cart does nothing or hangs — what now?**
 
-**A:** Wait a few minutes (backend job); if it still doesn’t generate, open a support ticket with cart attempt timestamp and dataset/project id. We can check job queue and generate manually.
+**A:** Files are retrieved from EMSL’s archive (tape) and packaged in the background, which can take minutes to hours for large or archived data; track progress in Past Downloads. If it still doesn’t generate, open a support ticket with cart attempt timestamp and dataset/project id. We can check job queue and generate manually.
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -228,7 +232,7 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 **Q: I can click “Download” while logged out — is that intended?**
 
-**A:** Some previews may show the modal but require authentication to access data. If files actually download without auth, report immediately (possible ACL bug).
+**A:** The Download and Past Downloads options in the data portal are disabled until you log in. If files actually download without auth, report immediately (possible ACL bug).
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -238,7 +242,7 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 **Q: Issues removing or managing Globus identities from profile.**
 
-**A:** If the remove identity button does nothing, it’s likely a UI bug; support can remove identities server-side.
+**A:** Globus identities are managed in the data portal under Settings (User Settings), where each identity has a Remove button and you can paste a Globus UUID and click Add. If the Remove button does nothing, it’s likely a UI bug; support can remove identities server-side.
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -390,7 +394,7 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 ## Navigation
 
-**Q: I need help with site navigation between Science Central and NEXUS.**
+**Q: I need help with site navigation between Science Central applications.**
 
 **A:** Some internal links open new tabs or redirect. If navigation breaks flow (losing search context), report exact link and behavior. We can harmonize link targets.
 
