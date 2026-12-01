@@ -7,7 +7,7 @@ If you can't find the answer you're looking for, or if the suggested solutions d
 
 **Q: I can't log in because my account is linked to an old email address I no longer access. What should I do?**
 
-**A:** Contact NEXUS support to update the account email. Support will verify identity and change the email so you can request password resets.
+**A:** The primary email is tied to your account and can't be changed from your profile. Contact Science Central support at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) to update it. Support will verify your identity and change the email so you can request password resets.
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -81,7 +81,7 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 **Q: How do I change my account email or link/unlink ORCID?**
 
-**A:** Update the Business email address field on your NEXUS My Profile page and click Submit All Changes. To link ORCID, answer “Do you authorize EMSL to post to your ORCID record?” in the ORCID iD Permissions section of My Profile; you’ll be redirected to ORCID to authorize the connection, then click Submit All Changes to save. For conflicts (email already used), request an account merge.
+**A:** Open **My Profile** from the account menu (top right of Science Central). Your primary email is shown under Contact Information; it is tied to your account and can't be changed there, so contact support to change it. To link ORCID, go to the Personal Information tab and click **Link ORCID**; you'll be redirected to ORCID to authorize the connection and then returned to your profile. For conflicts (email already used), request an account merge.
 
 If you still see issues or the issue isn't resolved, send us an email at [sc.support@pnnl.gov](mailto:sc.support@pnnl.gov) and include the items below:
 
@@ -390,7 +390,7 @@ If you still see issues or the issue isn't resolved, send us an email at [sc.sup
 
 ## Navigation
 
-**Q: I need help with site navigation between Science Central and NEXUS.**
+**Q: I need help with site navigation between Science Central applications.**
 
 **A:** Some internal links open new tabs or redirect. If navigation breaks flow (losing search context), report exact link and behavior. We can harmonize link targets.
 

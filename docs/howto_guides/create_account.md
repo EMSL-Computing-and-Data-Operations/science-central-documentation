@@ -8,7 +8,7 @@ If you are a new participant or user and have never used Environmental Molecular
 
 ![create_account](../_static/images/create_account/sc_header.png)
 
-2. After clicking on "Create Account" button user will be redirected to NEXUS Login page with a login form, at the bottom of the form there is a text which says
+2. After clicking on "Create Account" button user will be redirected to the EMSL login page with a login form, at the bottom of the form there is a text which says
 "New user? Register". User is supposed to click on "Register" to get started with the registration process.
 
 ![login_modal](../_static/images/create_account/login_modal.png)
@@ -29,7 +29,7 @@ User should select "ORCID iD Permissions" to ensure the orcid id is linked to th
 
 6. Once the "Complete Registration" button is clicked, user is taken back to the main page of Science Central™ as a logged in user.
 
-Users can also follow the same steps of registration from [Nexus user portal](https://nexus.emsl.pnnl.gov/Portal) where after the successful registration user is taken back to the Nexus home page.
+After registering, you can review and update your profile at any time from the account menu (top right of Science Central) under **My Profile**.
 
 
 
