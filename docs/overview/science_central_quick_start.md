@@ -5,11 +5,11 @@
 ### Platform Access
 1. **Navigate to**: https://sc.emsl.pnnl.gov/
 2. **Dashboard**: Access the All Modules view
-3. **Selection**: Choose the appropriate tool for your research. The All Modules view has six cards: Proposal Management, LIMS, Data, Modeling Workbench, Insight Engine, and Circles.
+3. **Selection**: Choose the appropriate tool for your research. The All Modules view has three cards: Research Pathway, LIMS, and Data. Modeling Workbench, Insight Engine, and Circles are not available yet.
 
 ### Component Selection Guide
 
-#### Choose **Proposal Management** when you need to:
+#### Choose **Research Pathway** when you need to:
 - Submit research proposals and letters of intent (LOI)
 - Track the status of submitted proposals
 - Manage user projects and experiments
@@ -40,44 +40,23 @@
 - Manage laboratory inventory and equipment
 - Create and manage experimental workflows
 
-#### Choose **Circles** when you need to:
-- Collaborate with other researchers
-- Share research findings
-- Connect with peers in your field
-- Participate in collaborative projects
-- Access shared resources and datasets
-
-#### Choose **Modeling Workbench** when you need to:
-- Develop machine learning models
-- Perform statistical analysis with Python, R, or Julia
-- Train deep learning models with TensorFlow
-- Access high-performance computing resources
-- Run batch processing jobs
-
-#### Choose **Insight Engine** when you need to:
-- Create data visualizations
-- Perform exploratory data analysis
-- Analyze multi-omics datasets
-- Use specialized bioinformatics tools
-- Build interactive dashboards
-
 ## Quick Start Workflows
 
 ### For Proposal Submission and Management
 
 #### Getting Started with Proposals
-1. **Access**: Select Proposal Management from the main menu
-2. **Login**: Authenticate through NEXUS User Portal
-3. **Navigate**: Use the dashboard to access key functions:
-   - **Proposals/Projects**: Submit new proposals and manage existing ones
+1. **Login**: Log in to Science Central with your EMSL account
+2. **Access**: Select **Research Pathway** from the All Modules view or the side menu
+3. **Navigate**: Use the User Pathway menu to access key functions:
+   - **Portal**: Submit new proposals and manage existing proposals and projects
    - **Schedule Experiments**: Book instrument time and plan experiments
    - **Get Data**: Access your experimental data and results
    - **Publications**: Manage publication requirements and submissions
-4. **Submit**: Click "Submit a Proposal/LOI" to start a new proposal
+4. **Submit**: Click "Create A New Proposal" to start a new proposal
 5. **Track**: Monitor proposal status and project progress through the dashboard
 
 #### Key Features Available:
-- **ORCID Integration**: Link your ORCID profile for streamlined submission
+- **ORCID Integration**: Link your ORCID iD from **My Profile** for streamlined submission
 - **Training Modules**: Access required training for facility use
 - **Reviews**: Participate in the peer review process
 - **Sample Status**: Track sample processing (coming soon)
@@ -130,6 +109,10 @@
 ### For New Data Science Users
 
 #### Getting Started with Python Analysis
+```{note}
+Modeling Workbench is not available on Science Central yet. This workflow will work once it launches.
+```
+
 1. **Access**: Select Modeling Workbench → Data Science
 2. **Environment**: JupyterLab will open with Python 3 kernel
 3. **Create**: New notebook for your analysis
@@ -162,6 +145,10 @@ plt.show()
 ### For Multi-omics Researchers
 
 #### Getting Started with MAP
+```{note}
+Insight Engine is not available on Science Central yet. This workflow will work once it launches.
+```
+
 1. **Access**: Select Insight Engine → MAP
 2. **Upload**: Use Data Upload to import your datasets
 3. **Explore**: Browse MAP Store for relevant applications
@@ -179,6 +166,10 @@ plt.show()
 ### For High-Performance Computing Users
 
 #### Getting Started with Tahoma OnDemand
+```{note}
+Modeling Workbench is not available on Science Central yet. This workflow will work once it launches.
+```
+
 1. **Access**: Select Modeling Workbench → Tahoma OnDemand
 2. **Dashboard**: Open OnDemand interface shows available applications
 3. **Resources**: Choose between Cluster Desktop, Jupyter, or RStudio
@@ -203,7 +194,7 @@ plt.show()
 
 #### Common Issues and Solutions
 
-**Issue**: Cannot access Proposal Management
+**Issue**: Cannot access Research Pathway
 - **Solution**: Ensure you have valid EMSL user credentials
 - **Alternative**: Check ORCID integration and profile completion
 - **Contact**: User Office at uo@emsl.pnnl.gov for account issues
@@ -265,7 +256,7 @@ plt.show()
 
 ## Best Practices
 
-### Proposal Management
+### Research Pathway
 - **Preparation**: Complete ORCID profile before submitting proposals
 - **Documentation**: Maintain clear project descriptions and objectives
 - **Deadlines**: Submit proposals well before deadline dates
@@ -318,7 +309,7 @@ plt.show()
 ### Documentation
 - **Platform Guides**: Comprehensive documentation for each component
 - **Tutorials**: Step-by-step instructional materials
-- **User Guides**: Specific documentation for Proposal Management, LIMS, and Data Portal
+- **User Guides**: Specific documentation for Research Pathway, LIMS, and Data Portal
 - **Best Practices**: Methodology recommendations
 - **FAQ Resources**: Answers to common questions at https://www.emsl.pnnl.gov/user-program/faqs
 
@@ -333,8 +324,7 @@ plt.show()
 1. **In-Platform Help**: Use the "How can I help you?" chat feature
 2. **Documentation**: Access comprehensive guides for each platform
 3. **Training Resources**: Complete online training modules
-4. **User Community**: Connect with other researchers through Circles
-5. **Direct Support**: Contact appropriate support team for specific issues
+4. **Direct Support**: Contact appropriate support team for specific issues
 
 ---
 

@@ -3,7 +3,7 @@ Welcome to Science Central™
 
 Science Central™ is an innovative and comprehensive platform provided by the Environmental Molecular Sciences Laboratory (EMSL) to revolutionize scientific investigations and research
 conducted at EMSL. It is a centralized project management, data analysis, visualization, collaboration and knowledge sharing hub, offering a seamless and integrated environment to accelerate 
-scientific discovery. Science Central™ offers seamless access to scientific data through Data Portal and variety of tools such as Modeling Workbench and Insights Engine to its users.
+scientific discovery. Science Central™ gives users access to proposals and projects through Research Pathway, sample metadata through LIMS, and scientific data through Data Portal.
 It empowers researchers to maximize their research potential, fostering a vibrant scientific community and driving impactful discoveries in fields such as environmental sciences, 
 materials research, and energy innovation. Serving as a hub, Science Central™ has multiple embedded web applications, each built and tailored with specific research needs and 
 workflows.
@@ -16,8 +16,8 @@ About applications of Science Central™
 
 Here is the overview of the key components and applications of Science Central™
 
-1. `Proposal Management <https://nexus.emsl.pnnl.gov/Portal>`_: 
-    Proposal Management system of Science Central™ streamlines and facilitates the process of research proposal submission, review and tracking, 
+1. `Research Pathway <https://sc.emsl.pnnl.gov/?subSrc=proposal_management>`_: 
+    Research Pathway, formerly Proposal Management, streamlines and facilitates the process of research proposal submission, review and tracking, 
     ensuring efficiency and collaboration among project participants and coordinators. It helps researchers to manage their resources through resource management component 
     which enables researchers/users to allocate and manage project resources efficiently. The platform also provides tools for tracking resource usage, including equipment, 
     materials, and personnel, ensuring optimal resource allocation.
@@ -37,6 +37,9 @@ Here is the overview of the key components and applications of Science Central�
 
 .. image:: ../_static/images/sc_overview/data_card.png
    :width: 1000
+
+.. note::
+   Insight Engine, Modeling Workbench and Circles are not available yet. Their cards are hidden on the All Modules view until they launch.
 
 4. `Insight Engine <https://sc.emsl.pnnl.gov/>`_:
     Visualization component of Science Central™ allows researchers to create interactive and visually compelling representations of their research data. It offers a variety of visualization 

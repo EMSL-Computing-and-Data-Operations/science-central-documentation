@@ -1,5 +1,9 @@
 # Modeling Workbench - Machine Learning and Simulation Platform
 
+```{note}
+Modeling Workbench is not available on Science Central yet. Its card is hidden on the All Modules view until it launches.
+```
+
 ## Overview
 
 The **Modeling Workbench** is one of the main components of Science Central™.
@@ -131,7 +135,7 @@ Data Science and TensorFlow (and the Insight Engine "Explore" environment) each 
 
 The Modeling Workbench is one of the main components accessible through the Science Central navigation, alongside:
 - All Modules (main dashboard)
-- Proposal Management
+- Research Pathway
 - LIMS
 - Data
 - Insight Engine
