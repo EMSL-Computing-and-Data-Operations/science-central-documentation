@@ -131,7 +131,7 @@ Data Science and TensorFlow (and the Insight Engine "Explore" environment) each 
 
 The Modeling Workbench is one of the main components accessible through the Science Central navigation, alongside:
 - All Modules (main dashboard)
-- Proposal Management
+- Research Pathway
 - LIMS
 - Data
 - Insight Engine
