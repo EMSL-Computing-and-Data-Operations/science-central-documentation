@@ -1,5 +1,9 @@
 # Insight Engine - Data Analysis and Visualization Platform
 
+```{note}
+Insight Engine is not available on Science Central yet. Its card is hidden on the All Modules view until it launches.
+```
+
 ## Overview
 
 The **Insight Engine** is Science Central's comprehensive platform for data analysis and visualization, designed to help researchers explore, interpret, and communicate research insights effectively.
