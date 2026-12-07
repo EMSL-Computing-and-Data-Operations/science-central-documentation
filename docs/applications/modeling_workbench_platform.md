@@ -1,5 +1,9 @@
 # Modeling Workbench - Machine Learning and Simulation Platform
 
+```{note}
+Modeling Workbench is not available on Science Central yet. Its card is hidden on the All Modules view until it launches.
+```
+
 ## Overview
 
 The **Modeling Workbench** is one of the main components of Science Central™.

@@ -5,7 +5,7 @@
 ### Platform Access
 1. **Navigate to**: https://sc.emsl.pnnl.gov/
 2. **Dashboard**: Access the All Modules view
-3. **Selection**: Choose the appropriate tool for your research. The All Modules view has six cards: Research Pathway, LIMS, Data, Modeling Workbench, Insight Engine, and Circles.
+3. **Selection**: Choose the appropriate tool for your research. The All Modules view has three cards: Research Pathway, LIMS, and Data. Modeling Workbench, Insight Engine, and Circles are not available yet.
 
 ### Component Selection Guide
 
@@ -39,27 +39,6 @@
 - Monitor analysis progress and results
 - Manage laboratory inventory and equipment
 - Create and manage experimental workflows
-
-#### Choose **Circles** when you need to:
-- Collaborate with other researchers
-- Share research findings
-- Connect with peers in your field
-- Participate in collaborative projects
-- Access shared resources and datasets
-
-#### Choose **Modeling Workbench** when you need to:
-- Develop machine learning models
-- Perform statistical analysis with Python, R, or Julia
-- Train deep learning models with TensorFlow
-- Access high-performance computing resources
-- Run batch processing jobs
-
-#### Choose **Insight Engine** when you need to:
-- Create data visualizations
-- Perform exploratory data analysis
-- Analyze multi-omics datasets
-- Use specialized bioinformatics tools
-- Build interactive dashboards
 
 ## Quick Start Workflows
 
@@ -130,6 +109,10 @@
 ### For New Data Science Users
 
 #### Getting Started with Python Analysis
+```{note}
+Modeling Workbench is not available on Science Central yet. This workflow will work once it launches.
+```
+
 1. **Access**: Select Modeling Workbench → Data Science
 2. **Environment**: JupyterLab will open with Python 3 kernel
 3. **Create**: New notebook for your analysis
@@ -162,6 +145,10 @@ plt.show()
 ### For Multi-omics Researchers
 
 #### Getting Started with MAP
+```{note}
+Insight Engine is not available on Science Central yet. This workflow will work once it launches.
+```
+
 1. **Access**: Select Insight Engine → MAP
 2. **Upload**: Use Data Upload to import your datasets
 3. **Explore**: Browse MAP Store for relevant applications
@@ -179,6 +166,10 @@ plt.show()
 ### For High-Performance Computing Users
 
 #### Getting Started with Tahoma OnDemand
+```{note}
+Modeling Workbench is not available on Science Central yet. This workflow will work once it launches.
+```
+
 1. **Access**: Select Modeling Workbench → Tahoma OnDemand
 2. **Dashboard**: Open OnDemand interface shows available applications
 3. **Resources**: Choose between Cluster Desktop, Jupyter, or RStudio
@@ -333,8 +324,7 @@ plt.show()
 1. **In-Platform Help**: Use the "How can I help you?" chat feature
 2. **Documentation**: Access comprehensive guides for each platform
 3. **Training Resources**: Complete online training modules
-4. **User Community**: Connect with other researchers through Circles
-5. **Direct Support**: Contact appropriate support team for specific issues
+4. **Direct Support**: Contact appropriate support team for specific issues
 
 ---
 
