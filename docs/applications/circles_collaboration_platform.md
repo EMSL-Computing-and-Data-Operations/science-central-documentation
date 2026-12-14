@@ -1,5 +1,9 @@
 # Circles - Collaboration Platform
 
+```{note}
+Circles is not available on Science Central yet. Its card is hidden on the All Modules view until it launches.
+```
+
 ## Overview
 
 **Circles** is a component of Science Central™ for collaboration and research sharing that integrates directly with Microsoft Teams.
